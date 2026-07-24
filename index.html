@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="CHRONOSCAPE — An immersive multi-layer parallax journey through the layers of existence."
+  >
+
+  <title>CHRONOSCAPE — A Journey Through Layers of Time</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =========================================
+       LOADING SCREEN
+  ========================================== -->
+  <div class="loader" id="loader" aria-label="Loading experience">
+    <div class="loader__ghost">CHRONOSCAPE</div>
+
+    <div class="loader__content">
+      <p class="loader__eyebrow">PREPARING YOUR JOURNEY</p>
+      <h1 class="loader__logo">CHRONOSCAPE</h1>
+
+      <div class="loader__track">
+        <span class="loader__line" id="loaderLine"></span>
+      </div>
+
+      <p class="loader__percentage" id="loaderPercentage">0%</p>
+    </div>
+  </div>
+
+
+  <!-- =========================================
+       CUSTOM CURSOR
+  ========================================== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <div class="cursor-ring" id="cursorRing">
+    <span id="cursorText"></span>
+  </div>
+
+
+  <!-- =========================================
+       NAVIGATION
+  ========================================== -->
+  <header class="site-header" id="siteHeader">
+
+    <a
+      href="#origin"
+      class="site-logo"
+      aria-label="Chronoscape home"
+    >
+      CHRONOSCAPE
+    </a>
+
+    <div class="chapter-display">
+      <span class="chapter-display__number" id="currentChapter">01</span>
+      <span class="chapter-display__line"></span>
+      <span class="chapter-display__name" id="currentChapterName">
+        ORIGIN
+      </span>
+    </div>
+
+    <button
+      class="menu-button magnetic"
+      id="menuButton"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+    >
+      <span></span>
+      <span></span>
+    </button>
+
+  </header>
+
+
+  <!-- =========================================
+       FULL SCREEN MENU
+  ========================================== -->
+  <div class="menu-overlay" id="menuOverlay">
+
+    <div class="menu-overlay__background">
+      CHRONOSCAPE
+    </div>
+
+    <nav
+      class="menu-navigation"
+      aria-label="Chapter navigation"
+    >
+
+      <a href="#origin" class="menu-link">
+        <span>01</span>
+        <strong>Origin</strong>
+      </a>
+
+      <a href="#awakening" class="menu-link">
+        <span>02</span>
+        <strong>Awakening</strong>
+      </a>
+
+      <a href="#civilization" class="menu-link">
+        <span>03</span>
+        <strong>Civilization</strong>
+      </a>
+
+      <a href="#signal" class="menu-link">
+        <span>04</span>
+        <strong>Signal</strong>
+      </a>
+
+      <a href="#ascension" class="menu-link">
+        <span>05</span>
+        <strong>Ascension</strong>
+      </a>
+
+      <a href="#beyond" class="menu-link">
+        <span>06</span>
+        <strong>Beyond</strong>
+      </a>
+
+    </nav>
+
+  </div>
+
+
+  <!-- =========================================
+       SCROLL PROGRESS
+  ========================================== -->
+  <aside
+    class="scroll-progress"
+    aria-hidden="true"
+  >
+    <div class="scroll-progress__track">
+
+      <div
+        class="scroll-progress__fill"
+        id="scrollProgressFill"
+      ></div>
+
+      <span class="progress-marker" style="--marker: 0"></span>
+      <span class="progress-marker" style="--marker: 0.2"></span>
+      <span class="progress-marker" style="--marker: 0.4"></span>
+      <span class="progress-marker" style="--marker: 0.6"></span>
+      <span class="progress-marker" style="--marker: 0.8"></span>
+      <span class="progress-marker" style="--marker: 1"></span>
+
+    </div>
+  </aside>
+
+
+  <!-- =========================================
+       MAIN EXPERIENCE
+  ========================================== -->
+  <main>
+
+
+    <!-- =========================================
+         01 — ORIGIN
+    ========================================== -->
+    <section
+      class="world world--origin"
+      id="origin"
+      data-chapter="01"
+      data-name="ORIGIN"
+      data-theme="dark"
+    >
+
+      <div
+        class="parallax-layer origin__deep"
+        data-speed="0.08"
+      ></div>
+
+      <div
+        class="parallax-layer origin__glow"
+        data-speed="0.18"
+        data-mouse="0.2"
+      ></div>
+
+      <div
+        class="parallax-layer origin__orb origin__orb--one"
+        data-speed="0.26"
+        data-horizontal="0.12"
+        data-mouse="0.6"
+      ></div>
+
+      <div
+        class="parallax-layer origin__orb origin__orb--two"
+        data-speed="0.38"
+        data-horizontal="-0.1"
+        data-mouse="-0.5"
+      ></div>
+
+      <div
+        class="parallax-layer dust-field dust-field--far"
+        data-speed="0.15"
+      ></div>
+
+      <div
+        class="parallax-layer dust-field dust-field--mid"
+        data-speed="0.42"
+      ></div>
+
+      <div
+        class="parallax-layer dust-field dust-field--near"
+        data-speed="1.1"
+      ></div>
+
+
+      <div class="world__sticky">
+
+        <div
+          class="world__content parallax-layer"
+          data-speed="0.25"
+        >
+
+          <p class="chapter-label reveal">
+            01 — ORIGIN
+          </p>
+
+          <h1 class="hero-title split-text">
+            BEFORE<br>
+            EVERYTHING
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            There was silence.
+          </p>
+
+        </div>
+
+
+        <div class="scroll-hint">
+          <span>SCROLL TO BEGIN</span>
+          <div class="scroll-hint__line"></div>
+        </div>
+
+      </div>
+
+      <div class="origin__warmth"></div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         02 — AWAKENING
+    ========================================== -->
+    <section
+      class="world world--awakening"
+      id="awakening"
+      data-chapter="02"
+      data-name="AWAKENING"
+      data-theme="dark"
+    >
+
+      <div
+        class="parallax-layer awakening__sky"
+        data-speed="0.08"
+      ></div>
+
+      <div
+        class="parallax-layer awakening__sun"
+        data-speed="0.1"
+        data-horizontal="0.03"
+        data-mouse="0.15"
+      ></div>
+
+      <div
+        class="parallax-layer mountain mountain--far"
+        data-speed="0.15"
+      ></div>
+
+      <div
+        class="parallax-layer mountain mountain--middle"
+        data-speed="0.3"
+        data-horizontal="-0.04"
+      ></div>
+
+      <div
+        class="parallax-layer awakening__mist awakening__mist--one"
+        data-speed="0.35"
+        data-horizontal="0.1"
+      ></div>
+
+      <div
+        class="parallax-layer awakening__mist awakening__mist--two"
+        data-speed="0.48"
+        data-horizontal="-0.08"
+      ></div>
+
+      <div
+        class="parallax-layer hill hill--near"
+        data-speed="0.62"
+      ></div>
+
+      <div
+        class="parallax-layer plant-layer"
+        data-speed="0.95"
+      >
+        <span class="plant plant--1"></span>
+        <span class="plant plant--2"></span>
+        <span class="plant plant--3"></span>
+        <span class="plant plant--4"></span>
+        <span class="plant plant--5"></span>
+      </div>
+
+      <div
+        class="parallax-layer leaves-layer"
+        data-speed="1.25"
+      >
+        <span class="leaf leaf--1"></span>
+        <span class="leaf leaf--2"></span>
+        <span class="leaf leaf--3"></span>
+        <span class="leaf leaf--4"></span>
+      </div>
+
+
+      <div class="world__sticky">
+
+        <div class="world__content world__content--left">
+
+          <p class="chapter-label reveal">
+            02 — AWAKENING
+          </p>
+
+          <h2 class="section-title split-text">
+            LIFE FOUND<br>
+            A WAY
+          </h2>
+
+          <p class="section-subtitle reveal">
+            From silence came movement.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         03 — CIVILIZATION
+    ========================================== -->
+    <section
+      class="world world--civilization"
+      id="civilization"
+      data-chapter="03"
+      data-name="CIVILIZATION"
+      data-theme="dark"
+    >
+
+      <div
+        class="parallax-layer civilization__sky"
+        data-speed="0.08"
+      ></div>
+
+      <div
+        class="parallax-layer civilization__sun"
+        data-speed="0.12"
+      ></div>
+
+
+      <div
+        class="parallax-layer giant-word giant-word--create"
+        data-speed="0.2"
+        data-horizontal="0.4"
+      >
+        CREATE
+      </div>
+
+      <div
+        class="parallax-layer giant-word giant-word--build"
+        data-speed="0.3"
+        data-horizontal="-0.3"
+      >
+        BUILD
+      </div>
+
+
+      <div
+        class="parallax-layer skyline skyline--far"
+        data-speed="0.18"
+        data-horizontal="0.04"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+
+      <div
+        class="parallax-layer skyline skyline--middle"
+        data-speed="0.38"
+        data-horizontal="-0.05"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+
+      <div
+        class="parallax-layer skyline skyline--near"
+        data-speed="0.65"
+        data-horizontal="0.04"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+
+      <div
+        class="parallax-layer architecture-lines"
+        data-speed="0.82"
+      ></div>
+
+
+      <div
+        class="parallax-layer foreground-building foreground-building--left"
+        data-speed="1.05"
+      ></div>
+
+      <div
+        class="parallax-layer foreground-building foreground-building--right"
+        data-speed="1.18"
+      ></div>
+
+
+      <div class="world__sticky">
+
+        <div class="world__content world__content--center">
+
+          <p class="chapter-label reveal">
+            03 — CIVILIZATION
+          </p>
+
+          <h2 class="section-title split-text">
+            WE BUILT<br>
+            UPWARD
+          </h2>
+
+          <p class="section-subtitle reveal">
+            Ideas became structures.<br>
+            Structures became worlds.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         04 — SIGNAL
+    ========================================== -->
+    <section
+      class="world world--signal"
+      id="signal"
+      data-chapter="04"
+      data-name="SIGNAL"
+      data-theme="dark"
+    >
+
+      <div
+        class="parallax-layer signal__background"
+        data-speed="0.05"
+      ></div>
+
+      <div
+        class="parallax-layer signal-grid"
+        data-speed="0.15"
+        data-scale="0.0004"
+      ></div>
+
+      <div
+        class="parallax-layer signal-word signal-word--one"
+        data-speed="0.2"
+        data-horizontal="0.35"
+      >
+        INFORMATION
+      </div>
+
+      <div
+        class="parallax-layer signal-word signal-word--two"
+        data-speed="0.32"
+        data-horizontal="-0.3"
+      >
+        INFINITE
+      </div>
+
+
+      <div
+        class="parallax-layer data-numbers data-numbers--far"
+        data-speed="0.22"
+      >
+        <span>010101</span>
+        <span>2048</span>
+        <span>∞</span>
+        <span>11001</span>
+        <span>42.7</span>
+      </div>
+
+
+      <div
+        class="parallax-layer data-blocks"
+        data-speed="0.52"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+
+      <div
+        class="parallax-layer data-lines"
+        data-speed="0.7"
+        data-horizontal="0.08"
+      ></div>
+
+
+      <div
+        class="parallax-layer digital-fragments"
+        data-speed="1.15"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+
+      <div class="world__sticky">
+
+        <div class="world__content world__content--center">
+
+          <p class="chapter-label reveal">
+            04 — SIGNAL
+          </p>
+
+          <h2 class="section-title signal-headline split-text">
+            WE ARE<br>
+            CONNECTED
+          </h2>
+
+          <p class="section-subtitle reveal">
+            Distance disappeared.<br>
+            Information became infinite.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         05 — ASCENSION
+    ========================================== -->
+    <section
+      class="world world--ascension"
+      id="ascension"
+      data-chapter="05"
+      data-name="ASCENSION"
+      data-theme="dark"
+    >
+
+      <div
+        class="parallax-layer ascension__space"
+        data-speed="0.04"
+      ></div>
+
+      <div
+        class="parallax-layer stars stars--far"
+        data-speed="0.08"
+      ></div>
+
+      <div
+        class="parallax-layer stars stars--middle"
+        data-speed="0.2"
+      ></div>
+
+      <div
+        class="parallax-layer stars stars--near"
+        data-speed="0.48"
+      ></div>
+
+
+      <div
+        class="parallax-layer planet"
+        data-speed="0.25"
+        data-horizontal="0.18"
+        data-mouse="0.3"
+      >
+        <div class="planet__surface"></div>
+      </div>
+
+
+      <div
+        class="parallax-layer orbit orbit--one"
+        data-speed="0.32"
+      ></div>
+
+      <div
+        class="parallax-layer orbit orbit--two"
+        data-speed="0.42"
+      ></div>
+
+
+      <div
+        class="parallax-layer asteroid asteroid--one"
+        data-speed="0.85"
+      ></div>
+
+      <div
+        class="parallax-layer asteroid asteroid--two"
+        data-speed="1.1"
+      ></div>
+
+      <div
+        class="parallax-layer asteroid asteroid--three"
+        data-speed="1.35"
+      ></div>
+
+
+      <div class="world__sticky">
+
+        <div class="world__content world__content--left">
+
+          <p class="chapter-label reveal">
+            05 — ASCENSION
+          </p>
+
+          <h2 class="section-title split-text">
+            WE LOOKED<br>
+            BEYOND
+          </h2>
+
+          <p class="section-subtitle reveal">
+            The horizon was never the limit.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         06 — BEYOND
+    ========================================== -->
+    <section
+      class="world world--beyond"
+      id="beyond"
+      data-chapter="06"
+      data-name="BEYOND"
+      data-theme="light"
+    >
+
+      <div
+        class="parallax-layer beyond__texture"
+        data-speed="0.04"
+      ></div>
+
+      <div
+        class="parallax-layer beyond__circle beyond__circle--one"
+        data-speed="0.16"
+        data-horizontal="0.05"
+      ></div>
+
+      <div
+        class="parallax-layer beyond__circle beyond__circle--two"
+        data-speed="0.42"
+        data-horizontal="-0.08"
+      ></div>
+
+
+      <div
+        class="parallax-layer beyond__giant-word"
+        data-speed="0.08"
+        data-horizontal="-0.08"
+      >
+        BEYOND
+      </div>
+
+
+      <div
+        class="parallax-layer beyond__floating-text beyond__floating-text--one"
+        data-speed="0.62"
+      >
+        THE UNKNOWN
+      </div>
+
+      <div
+        class="parallax-layer beyond__floating-text beyond__floating-text--two"
+        data-speed="0.82"
+      >
+        THE UNWRITTEN
+      </div>
+
+
+      <div class="world__sticky">
+
+        <div class="world__content world__content--center">
+
+          <p class="chapter-label reveal">
+            06 — BEYOND
+          </p>
+
+          <h2 class="section-title split-text">
+            WHAT COMES<br>
+            NEXT?
+          </h2>
+
+          <p class="section-subtitle reveal">
+            That part is yours.
+          </p>
+
+          <p class="final-message reveal">
+            THE NEXT LAYER HAS NOT BEEN WRITTEN YET.
+          </p>
+
+          <button
+            class="restart-button magnetic"
+            id="restartButton"
+          >
+            <span>BEGIN AGAIN</span>
+            <span class="restart-button__arrow">↗</span>
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =========================================
+       FOOTER
+  ========================================== -->
+  <footer class="site-footer">
+
+    <span>CHRONOSCAPE</span>
+
+    <span>
+      A JOURNEY THROUGH LAYERS OF TIME
+    </span>
+
+    <span>© 2026</span>
+
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
